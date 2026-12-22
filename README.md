@@ -17,6 +17,22 @@
 
 ---
 
+### 📖 Beyt-yab: Search Persian poetry by meaning
+
+<a href="https://beytyab.mahyarmozafar.ir">
+  <img src="assets/beytyab.jpg" width="100%" alt="Beyt-yab, an open verse book showing a Persian couplet by Saadi" />
+</a>
+
+Write how you feel in Persian, and it finds verses by **Hafez, Saadi and Rumi** with the same meaning. The AI runs in your browser: no server, no account. Free.
+
+<p>
+  <a href="https://beytyab.mahyarmozafar.ir"><img src="https://img.shields.io/badge/Try_it-beytyab.mahyarmozafar.ir-2563eb?style=flat-square&logo=safari&logoColor=white" alt="Website" /></a>
+  <a href="https://mahyarmozafar.ir/en/projects/beytyab/"><img src="https://img.shields.io/badge/Case_study-How_it_works-7c3aed?style=flat-square&logo=readthedocs&logoColor=white" alt="Case study" /></a>
+  <a href="https://github.com/MahyarMozafar/beytyab"><img src="https://img.shields.io/badge/Code-JavaScript_·_Python-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="Beyt-yab repo" /></a>
+</p>
+
+---
+
 ### ✅ Tik: Add it. Tick it.
 
 <a href="https://tik.mahyarmozafar.ir">
